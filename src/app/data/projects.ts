@@ -2,6 +2,44 @@ import { Project } from '../models/project.model';
 
 export const PROJECTS = [
   {
+    title: 'Employee Manager System' as const,
+    shortDescription:
+      'Sistema full-stack para gerenciamento de funcionários, desenvolvido com ASP.NET Core, Angular e SQL Server.',
+    detailedDescription:
+      'Projeto full-stack criado para praticar desenvolvimento de sistemas corporativos com backend em ASP.NET Core, frontend em Angular e persistência de dados em SQL Server. O foco principal foi consolidar operações CRUD, integração entre camadas e organização do código.',
+    highlights: [
+      'API REST desenvolvida com ASP.NET Core',
+      'Frontend em Angular consumindo dados do backend',
+      'Persistência em banco relacional SQL Server',
+      'Operações CRUD para gerenciamento de funcionários'
+    ],
+    technologies: ['ASP.NET Core', 'Angular', 'SQL Server'],
+    images: [
+      {
+        src: 'images/projects/employee-manager/01.png',
+        alt: 'Tela do Employee Manager System'
+      },
+      {
+        src: 'images/projects/employee-manager/02.png',
+        alt: 'Tela Create Employee do Employee Manager System'
+      },
+      {
+        src: 'images/projects/employee-manager/03.png',
+        alt: 'Tela Edit Employee do Employee Manager System'
+      },
+      {
+        src: 'images/projects/employee-manager/04.png',
+        alt: 'Tela SWAGGER API do Employee Manager System'
+      },
+      {
+        src: 'images/projects/employee-manager/05.png',
+        alt: 'Tela MS SQL Server do Employee Manager System'
+      }
+
+    ],
+    repositoryUrl: 'https://github.com/MorriganDM/employee-manager-system'
+  },
+  {
     title: 'Ponto Cego' as const,
     shortDescription:
       'Blog editorial bilíngue desenvolvido para uma cliente, com Angular, SSR e Sanity CMS.',
@@ -92,106 +130,6 @@ export const PROJECTS = [
     repositoryUrl: 'https://github.com/MorriganDM/service-order-app'
   },
   {
-    title: 'Employee Manager System' as const,
-    shortDescription:
-      'Sistema full-stack para gerenciamento de funcionários, desenvolvido com ASP.NET Core, Angular e SQL Server.',
-    detailedDescription:
-      'Projeto full-stack criado para praticar desenvolvimento de sistemas corporativos com backend em ASP.NET Core, frontend em Angular e persistência de dados em SQL Server. O foco principal foi consolidar operações CRUD, integração entre camadas e organização do código.',
-    highlights: [
-      'API REST desenvolvida com ASP.NET Core',
-      'Frontend em Angular consumindo dados do backend',
-      'Persistência em banco relacional SQL Server',
-      'Operações CRUD para gerenciamento de funcionários'
-    ],
-    technologies: ['ASP.NET Core', 'Angular', 'SQL Server'],
-    images: [
-      {
-        src: 'images/projects/employee-manager/01.png',
-        alt: 'Tela do Employee Manager System'
-      },
-      {
-        src: 'images/projects/employee-manager/02.png',
-        alt: 'Tela Create Employee do Employee Manager System'
-      },
-      {
-        src: 'images/projects/employee-manager/03.png',
-        alt: 'Tela Edit Employee do Employee Manager System'
-      },
-      {
-        src: 'images/projects/employee-manager/04.png',
-        alt: 'Tela SWAGGER API do Employee Manager System'
-      },
-      {
-        src: 'images/projects/employee-manager/05.png',
-        alt: 'Tela MS SQL Server do Employee Manager System'
-      }
-      
-    ],
-    repositoryUrl: 'https://github.com/MorriganDM/employee-manager-system'
-  },
-  {
-    title: 'Portfolio Website' as const,
-    shortDescription:
-      'Site pessoal e portfólio de projetos desenvolvido em Angular.',
-    detailedDescription:
-      'Site pessoal desenvolvido em Angular para apresentar projetos, tecnologias, trajetória profissional e links de contato. O projeto centraliza meu portfólio e também serve como exercício prático de frontend, componentização, organização de dados e manutenção de uma aplicação web pessoal.',
-    highlights: [
-      'Interface responsiva construída com Angular e TypeScript',
-      'Cards de projetos com carrossel de imagens e visualização detalhada',
-      'Organização de conteúdo em componentes e dados reutilizáveis',
-      'Versionamento e publicação do código com Git e GitHub'
-    ],
-    technologies: ['Angular', 'TypeScript', 'HTML', 'CSS', 'Git', 'GitHub'],
-    images: [
-      {
-        src: 'images/projects/portfolio/PP1.png',
-        alt: 'Apresentação de Pedro Nascimento com destaque para sua atuação na PrintPress Soluções'
-      },
-      {
-        src: 'images/projects/portfolio/PP2.png',
-        alt: 'Trajetória profissional na PrintPress Soluções e em Unity/C#, com formação, idiomas e estudos'
-      },
-      {
-        src: 'images/projects/portfolio/PP3.png',
-        alt: 'Categorias de habilidades: backend, APIs e dados, web e mobile, jogos, infraestrutura e ferramentas'
-      },
-      {
-        src: 'images/projects/portfolio/PP4.png',
-        alt: 'Cards e carrosséis de Ponto Cego, Service Orders App e Employee Manager System'
-      },
-      {
-        src: 'images/projects/portfolio/PP5.png',
-        alt: 'Seção de contato com links para GitHub, LinkedIn e e-mail'
-      }
-    ],
-    repositoryUrl: 'https://github.com/MorriganDM/pedro-portfolio.git'
-  },
-  {
-    title: 'Currency Converter WPF' as const,
-    shortDescription:
-      'Aplicação desktop em C# e WPF para conversão de moedas utilizando consumo de API externa.',
-    detailedDescription:
-      'Aplicação desktop criada para praticar desenvolvimento em C#, WPF, requisições HTTP e consumo de dados externos. O projeto realiza conversão de moedas a partir de informações obtidas por uma API externa.',
-    highlights: [
-      'Interface desktop desenvolvida com WPF',
-      'Consumo de API externa',
-      'Tratamento e exibição de dados retornados pela API',
-      'Organização da lógica de conversão em C#'
-    ],
-    technologies: ['C#', 'WPF', 'API REST'],
-    images: [
-      {
-        src: 'images/projects/currency-converter/01.png',
-        alt: 'Tela do Currency Converter WPF'
-      },
-      {
-        src: 'images/projects/currency-converter/02.png',
-        alt: 'Tela do Currency Converter WPF com dropdown aberto'
-      }
-    ],
-    repositoryUrl: 'https://github.com/MorriganDM/currency-converter-wpf'
-  },
-  {
     title: 'Sistema de Combate com Cartas' as const,
     shortDescription:
       'Projeto freelance privado em Unity/C# com sistemas de gameplay, efeitos configuráveis, passivas, UI e ScriptableObjects.',
@@ -235,5 +173,67 @@ export const PROJECTS = [
       }
     ],
     isPrivate: true
+  },
+  {
+    title: 'Currency Converter WPF' as const,
+    shortDescription:
+      'Aplicação desktop em C# e WPF para conversão de moedas utilizando consumo de API externa.',
+    detailedDescription:
+      'Aplicação desktop criada para praticar desenvolvimento em C#, WPF, requisições HTTP e consumo de dados externos. O projeto realiza conversão de moedas a partir de informações obtidas por uma API externa.',
+    highlights: [
+      'Interface desktop desenvolvida com WPF',
+      'Consumo de API externa',
+      'Tratamento e exibição de dados retornados pela API',
+      'Organização da lógica de conversão em C#'
+    ],
+    technologies: ['C#', 'WPF', 'API REST'],
+    images: [
+      {
+        src: 'images/projects/currency-converter/01.png',
+        alt: 'Tela do Currency Converter WPF'
+      },
+      {
+        src: 'images/projects/currency-converter/02.png',
+        alt: 'Tela do Currency Converter WPF com dropdown aberto'
+      }
+    ],
+    repositoryUrl: 'https://github.com/MorriganDM/currency-converter-wpf'
+  },
+  {
+    title: 'Portfolio Website' as const,
+    shortDescription:
+      'Site pessoal e portfólio de projetos desenvolvido em Angular.',
+    detailedDescription:
+      'Site pessoal desenvolvido em Angular para apresentar projetos, tecnologias, trajetória profissional e links de contato. O projeto centraliza meu portfólio e também serve como exercício prático de frontend, componentização, organização de dados e manutenção de uma aplicação web pessoal.',
+    highlights: [
+      'Interface responsiva construída com Angular e TypeScript',
+      'Cards de projetos com carrossel de imagens e visualização detalhada',
+      'Organização de conteúdo em componentes e dados reutilizáveis',
+      'Versionamento e publicação do código com Git e GitHub'
+    ],
+    technologies: ['Angular', 'TypeScript', 'HTML', 'CSS', 'Git', 'GitHub'],
+    images: [
+      {
+        src: 'images/projects/portfolio/PP1.png',
+        alt: 'Apresentação de Pedro Nascimento com destaque para sua atuação na PrintPress Soluções'
+      },
+      {
+        src: 'images/projects/portfolio/PP2.png',
+        alt: 'Trajetória profissional na PrintPress Soluções e em Unity/C#, com formação, idiomas e estudos'
+      },
+      {
+        src: 'images/projects/portfolio/PP3.png',
+        alt: 'Categorias de habilidades: backend, APIs e dados, web e mobile, jogos, infraestrutura e ferramentas'
+      },
+      {
+        src: 'images/projects/portfolio/PP4.png',
+        alt: 'Cards e carrosséis de Ponto Cego, Service Orders App e Employee Manager System'
+      },
+      {
+        src: 'images/projects/portfolio/PP5.png',
+        alt: 'Seção de contato com links para GitHub, LinkedIn e e-mail'
+      }
+    ],
+    repositoryUrl: 'https://github.com/MorriganDM/pedro-portfolio.git'
   }
 ] satisfies Project[];

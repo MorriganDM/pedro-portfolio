@@ -22,16 +22,18 @@ describe('App', () => {
     const page = fixture.nativeElement as HTMLElement;
     const heading = page.querySelector('h1');
     const cards = page.querySelectorAll<HTMLElement>('.project-card');
-    const image = cards[0].querySelector<HTMLImageElement>('img');
+    const pontoCego = cards[1];
+    const image = pontoCego.querySelector<HTMLImageElement>('img');
     const english = page.querySelector<HTMLAnchorElement>('a[hreflang="en"]')!;
     const portuguese = page.querySelector<HTMLAnchorElement>('a[hreflang="pt-BR"]')!;
 
     expect(heading?.textContent).toContain('Desenvolvedor Full Stack');
     expect(cards).toHaveLength(6);
-    expect(cards[0].querySelector('h3')?.textContent).toBe('Ponto Cego');
+    expect(cards[0].querySelector('h3')?.textContent).toBe('Employee Manager System');
+    expect(pontoCego.querySelector('h3')?.textContent).toBe('Ponto Cego');
     expect(english.getAttribute('href')).toBe('/en/#projects');
 
-    cards[0].querySelector<HTMLButtonElement>('button[aria-label="Próxima imagem"]')!.click();
+    pontoCego.querySelector<HTMLButtonElement>('button[aria-label="Próxima imagem"]')!.click();
     await fixture.whenStable();
     expect(image?.getAttribute('src')).toContain('ponto-cego/02.png');
 
@@ -39,17 +41,17 @@ describe('App', () => {
     await fixture.whenStable();
     expect(heading?.textContent).toContain('Full Stack Developer');
     expect(page.querySelectorAll('.project-card')).toHaveLength(6);
-    expect(cards[0]).toBe(page.querySelector('.project-card'));
+    expect(pontoCego).toBe(page.querySelectorAll('.project-card')[1]);
     expect(image?.alt).toContain('Portuguese homepage');
     expect(image?.getAttribute('src')).toContain('ponto-cego/02.png');
     expect(english.getAttribute('aria-current')).toBe('page');
-    expect(cards[5].querySelector('h3')?.textContent).toBe('Card Combat System');
+    expect(cards[3].querySelector('h3')?.textContent).toBe('Card Combat System');
 
     portuguese.click();
     await fixture.whenStable();
     expect(heading?.textContent).toContain('Desenvolvedor Full Stack');
     expect(portuguese.getAttribute('aria-current')).toBe('page');
-    expect(cards[5].querySelector('h3')?.textContent).toBe('Sistema de Combate com Cartas');
+    expect(cards[3].querySelector('h3')?.textContent).toBe('Sistema de Combate com Cartas');
     expect(image?.alt).toContain('em português');
   });
 

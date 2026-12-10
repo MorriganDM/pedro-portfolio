@@ -10,7 +10,7 @@ const pt = {
   hero: {
     headingLead: 'Desenvolvedor',
     headingAccent: 'Full Stack',
-    description: 'Trabalho no desenvolvimento e na manutenção de aplicações para ERP, com Python e FastAPI no backend, Flutter nas interfaces e integrações via APIs REST.',
+    description: 'Trabalho no desenvolvimento e na manutenção de aplicações para ERP, com Python, FastAPI, Flutter e integrações via APIs REST. Também desenvolvo projetos com C#/.NET, ASP.NET Core e Angular.',
     projects: 'Ver projetos',
     currentExperience: 'Experiência atual',
     since: 'Desde',
@@ -112,7 +112,7 @@ const en = {
   hero: {
     headingLead: 'Full Stack',
     headingAccent: 'Developer',
-    description: 'I build and maintain ERP applications, using Python and FastAPI for the backend, Flutter for the user interface, and REST APIs for integrations.',
+    description: 'I build and maintain ERP applications using Python, FastAPI, Flutter, and REST API integrations. I also develop projects with C#/.NET, ASP.NET Core, and Angular.',
     projects: 'View projects',
     currentExperience: 'Current role',
     since: 'Since',
