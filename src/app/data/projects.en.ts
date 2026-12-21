@@ -8,22 +8,49 @@ type ProjectTranslation = Pick<Project, 'shortDescription' | 'detailedDescriptio
 };
 
 const translations = {
-  'Ponto Cego': {
-    shortDescription: 'A bilingual editorial blog built for a client with Angular, server-side rendering, and Sanity CMS.',
+  'Ponto Cego 2.0': {
+    shortDescription:
+      'Bilingual publishing platform with an Angular website and a custom workspace for editing, translating, and publishing articles.',
     detailedDescription:
-      'A live editorial blog about technology, law, and society, built for a client. The frontend uses Angular and TypeScript with SCSS styles. Angular and Express handle server-side rendering, and Sanity CMS manages editorial content in Portuguese and English.',
+      'I built version 2.0 of Ponto Cego, a blog about technology, law, and society. Editors can revise and preview an article while readers continue to see the published version. Validation of the content migration from Sanity is still in progress.',
     highlights: [
-      'Frontend development with Angular, TypeScript, and SCSS for a client project',
-      'Server-side rendering with Angular and Express',
-      'Sanity CMS integration for editorial content management',
-      'Support for Portuguese and English',
-      'Published online with Railway'
+      'Angular renders public pages on the server and the editorial workspace in the browser',
+      'A C# and ASP.NET Core 10 API supports draft autosave, revision history, and restoring earlier versions',
+      'Publishing runs in an EF Core transaction with SQLite to preserve the previous version if a step fails',
+      'Google sign-in via OpenID Connect, API authorization, and CSRF protection secure the editorial workspace',
+      'Caddy acts as a reverse proxy for the API and the Angular rendering server',
+      'xUnit tests cover publishing and draft privacy, while Vitest tests cover editing conflicts'
     ],
     imageAlts: [
-      'Ponto Cego’s English homepage with a headline about technology and a black circular illustration',
-      'Ponto Cego’s Portuguese homepage with the headline “Technology is never neutral” and the latest articles',
-      'Ponto Cego’s English article listing with search, topic filters, sorting, and a story about Meta in Brazilian elections',
-      'Mobile view of an English Ponto Cego article about Meta in Brazilian elections, with a summary and a protest photo'
+      'Ponto Cego homepage with the headline “Tecnologia nunca é neutra”',
+      'Article archive with search, topic filter and date sorting',
+      'Mobile view of the article “Onde mora a memória digital”',
+      'Editorial dashboard with filters and articles in Portuguese and English',
+      'Article editor with fields for the title, summary, topic and cover image',
+      'Revision history with options to view earlier versions',
+      'Translation dashboard showing linked articles and pending translations'
+    ]
+  },
+  'CarolinaCordeiro.Art': {
+    shortDescription:
+      'Interactive Angular gallery with a dashboard where the artist can organize the collection, publish artwork, and select featured pieces.',
+    detailedDescription:
+      'I built a portfolio where visitors can tilt the frame and enlarge each artwork to explore its details. In a private dashboard, the artist edits each entry and decides what appears in the gallery. The API restricts access to images of unpublished works.',
+    highlights: [
+      'Interactive Angular frame with mouse, touch, and keyboard controls',
+      'A C# and ASP.NET Core 10 API organized by feature, with EF Core and SQLite for collection data',
+      'Google sign-in via OpenID Connect and an artist-only access policy with ASP.NET Core Identity',
+      'Upload checks for file size, image format, and dimensions using SkiaSharp',
+      'Multi-stage Docker build and a persistent volume for the database and images',
+      'xUnit tests cover private image access, while Vitest tests cover gestures and artwork editing'
+    ],
+    imageAlts: [
+      'Gallery homepage featuring Johanna',
+      'Gallery with the framed artwork and a link to the details of Johanna',
+      'Johanna detail page with the frame tilted in perspective',
+      'Mobile view of Johanna with an option to enlarge the artwork',
+      'Artist dashboard with the artwork list and controls to add or edit a piece',
+      'Artwork editor with an image preview, technique, category and publishing options'
     ]
   },
   'Service Orders App': {

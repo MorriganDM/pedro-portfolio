@@ -21,6 +21,21 @@ describe('Projects', () => {
     expect(component).toBeTruthy();
   });
 
+  it('links to the public sites without exposing private repositories', () => {
+    const cards = fixture.nativeElement.querySelectorAll('.project-card') as NodeListOf<HTMLElement>;
+    for (const [title, url] of [
+      ['Ponto Cego 2.0', 'https://ponto-cego-v2-production.up.railway.app/'],
+      ['CarolinaCordeiro.Art', 'https://carolinacordeiro-art.up.railway.app/']
+    ]) {
+      const card = Array.from(cards).find(item => item.querySelector('h3')?.textContent === title);
+      const links = card!.querySelectorAll<HTMLAnchorElement>('.project-actions a');
+      expect(Array.from(links, link => link.href)).toEqual([url]);
+      const click = new MouseEvent('click', { bubbles: true, cancelable: true });
+      links[0].dispatchEvent(click);
+      expect(click.defaultPrevented).toBe(false);
+    }
+  });
+
   it('prioritizes .NET projects and preserves their order across languages', async () => {
     const language = TestBed.inject(LanguageService);
     const titles = () => Array.from(
@@ -33,7 +48,8 @@ describe('Projects', () => {
     await fixture.whenStable();
     expect(titles()).toEqual([
       'Employee Manager System',
-      'Ponto Cego',
+      'Ponto Cego 2.0',
+      'CarolinaCordeiro.Art',
       'Service Orders App',
       'Sistema de Combate com Cartas',
       'Currency Converter WPF',
@@ -45,7 +61,8 @@ describe('Projects', () => {
     await fixture.whenStable();
     expect(titles()).toEqual([
       'Employee Manager System',
-      'Ponto Cego',
+      'Ponto Cego 2.0',
+      'CarolinaCordeiro.Art',
       'Service Orders App',
       'Card Combat System',
       'Currency Converter WPF',

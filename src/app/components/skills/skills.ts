@@ -17,13 +17,13 @@ export class Skills {
         id: 'backend',
         ...copy.backend,
         icon: 'bi bi-server',
-        skills: ['Python', 'FastAPI', this.language.copy().hero.restApis, 'C#/.NET', 'ASP.NET Core', 'PostgreSQL', 'SQL Server']
+        skills: ['C#/.NET', 'ASP.NET Core', 'EF Core', 'SQLite', 'xUnit', 'Python', 'FastAPI', this.language.copy().hero.restApis, 'PostgreSQL', 'SQL Server']
       },
       {
         id: 'web',
         ...copy.web,
         icon: 'bi bi-window-sidebar',
-        skills: ['Flutter', 'Dart', 'Angular', 'TypeScript']
+        skills: ['Angular', 'TypeScript', 'Angular SSR', 'Vitest', 'Flutter', 'Dart']
       },
       {
         id: 'games',
@@ -35,7 +35,7 @@ export class Skills {
         id: 'infrastructure',
         ...copy.infrastructure,
         icon: 'bi bi-terminal',
-        skills: ['Linux', 'Docker', copy.containers, 'Git', 'GitHub']
+        skills: ['Linux', 'Docker', copy.containers, 'Caddy', 'Git', 'GitHub']
       }
     ];
   });

@@ -40,39 +40,96 @@ export const PROJECTS = [
     repositoryUrl: 'https://github.com/MorriganDM/employee-manager-system'
   },
   {
-    title: 'Ponto Cego' as const,
+    title: 'Ponto Cego 2.0' as const,
     shortDescription:
-      'Blog editorial bilíngue desenvolvido para uma cliente, com Angular, SSR e Sanity CMS.',
+      'Plataforma editorial bilíngue com site em Angular e uma redação própria para editar, traduzir e publicar artigos.',
     detailedDescription:
-      'Blog editorial sobre tecnologia, direito e sociedade, desenvolvido para uma cliente e publicado online. O frontend utiliza Angular e TypeScript, com estilos em SCSS e renderização no servidor (SSR) com Angular e Express. A integração com Sanity CMS permite o gerenciamento do conteúdo editorial, com suporte bilíngue em português e inglês.',
+      'Desenvolvi a versão 2.0 do Ponto Cego, blog sobre tecnologia, direito e sociedade. A equipe pode editar um artigo e conferir a prévia sem alterar o texto que os leitores veem. A migração definitiva do acervo do Sanity ainda está em validação.',
     highlights: [
-      'Desenvolvimento frontend com Angular, TypeScript e SCSS para um projeto de cliente',
-      'Renderização no servidor (SSR) com Angular e Express',
-      'Integração com Sanity CMS para gerenciamento editorial',
-      'Suporte bilíngue em português e inglês',
-      'Publicação na Railway e disponibilização do blog online'
+      'Angular renderiza as páginas públicas no servidor e a área de edição no navegador',
+      'API em C# e ASP.NET Core 10 com salvamento automático de rascunhos, histórico e restauração de revisões',
+      'Publicação em uma transação do EF Core com SQLite para preservar a versão anterior em caso de falha',
+      'Acesso à redação via Google e OpenID Connect, com autorização na API e proteção contra CSRF',
+      'Caddy como proxy reverso para a API e o servidor de renderização do Angular',
+      'Testes com xUnit para publicação e isolamento de rascunhos e com Vitest para conflitos de edição'
     ],
-    technologies: ['Angular', 'TypeScript', 'Angular SSR', 'Express', 'SCSS', 'Sanity CMS'],
+    technologies: ['C#', 'ASP.NET Core', 'Angular SSR', 'TypeScript', 'EF Core', 'SQLite', 'Caddy', 'xUnit', 'Vitest'],
     images: [
       {
-        src: 'images/projects/ponto-cego/01.png',
-        alt: 'Página inicial do Ponto Cego em inglês, com chamada sobre tecnologia e ilustração circular em preto'
+        src: 'images/projects/ponto-cego/inicio.webp',
+        alt: 'Página inicial do Ponto Cego com a chamada “Tecnologia nunca é neutra”'
       },
       {
-        src: 'images/projects/ponto-cego/02.png',
-        alt: 'Página inicial do Ponto Cego em português, com a chamada Tecnologia nunca é neutra e seção de últimos artigos'
+        src: 'images/projects/ponto-cego/artigos.webp',
+        alt: 'Arquivo de artigos com busca, filtro por tema e ordenação por data'
       },
       {
-        src: 'images/projects/ponto-cego/03.png',
-        alt: 'Listagem de artigos do Ponto Cego em inglês, com busca, filtro por tema, ordenação por data e artigo sobre a Meta nas eleições brasileiras'
+        src: 'images/projects/ponto-cego/artigo-mobile.webp',
+        alt: 'Artigo “Onde mora a memória digital” na tela de um celular'
       },
       {
-        src: 'images/projects/ponto-cego/04.png',
-        alt: 'Artigo do Ponto Cego em inglês na visualização mobile, com título sobre a Meta nas eleições brasileiras, resumo e foto de manifestação'
+        src: 'images/projects/ponto-cego/gerenciamento-artigos.webp',
+        alt: 'Painel da redação com filtros e artigos em português e inglês'
+      },
+      {
+        src: 'images/projects/ponto-cego/editor-desktop.webp',
+        alt: 'Editor de artigos com campos de título, resumo, tema e imagem de capa'
+      },
+      {
+        src: 'images/projects/ponto-cego/historico-desktop.webp',
+        alt: 'Histórico de revisões com opções para consultar versões anteriores'
+      },
+      {
+        src: 'images/projects/ponto-cego/traducoes.webp',
+        alt: 'Painel de traduções com artigos vinculados e traduções pendentes'
       }
     ],
     repositoryUrl: 'https://github.com/MorriganDM/ponto-cego',
-    liveUrl: 'https://ponto-cego-production.up.railway.app',
+    liveUrl: 'https://ponto-cego-v2-production.up.railway.app/',
+    isPrivate: true
+  },
+  {
+    title: 'CarolinaCordeiro.Art' as const,
+    shortDescription:
+      'Galeria interativa em Angular com um painel para a artista organizar o acervo, publicar obras e escolher destaques.',
+    detailedDescription:
+      'Desenvolvi um portfólio em que visitantes podem inclinar a moldura e ampliar a imagem para examinar os detalhes de cada obra. No painel privado, a artista edita as fichas e decide o que aparece na galeria. A API restringe o acesso às imagens de obras ainda não publicadas.',
+    highlights: [
+      'Moldura interativa em Angular com suporte a mouse, toque e teclado',
+      'API em C# e ASP.NET Core 10 organizada por funcionalidades, com EF Core e SQLite para os dados do acervo',
+      'Login com Google via OpenID Connect e autorização restrita à artista pelo ASP.NET Core Identity',
+      'Validação de formato, tamanho e dimensões das imagens com SkiaSharp antes do armazenamento',
+      'Build em múltiplos estágios com Docker e volume persistente para o banco e as imagens',
+      'Testes com xUnit para acesso a imagens privadas e com Vitest para gestos e edição de obras'
+    ],
+    technologies: ['C#', 'ASP.NET Core', 'Angular', 'TypeScript', 'EF Core', 'SQLite', 'SkiaSharp', 'Docker', 'xUnit', 'Vitest'],
+    images: [
+      {
+        src: 'images/projects/carolina-cordeiro-art/inicio.webp',
+        alt: 'Página inicial da galeria com a obra Johanna em destaque'
+      },
+      {
+        src: 'images/projects/carolina-cordeiro-art/galeria.webp',
+        alt: 'Galeria com a obra emoldurada e link para a ficha de Johanna'
+      },
+      {
+        src: 'images/projects/carolina-cordeiro-art/3d.webp',
+        alt: 'Ficha de Johanna com a moldura inclinada em perspectiva'
+      },
+      {
+        src: 'images/projects/carolina-cordeiro-art/mobile-obra.webp',
+        alt: 'Ficha de Johanna no celular com opção de ampliar a obra'
+      },
+      {
+        src: 'images/projects/carolina-cordeiro-art/painel.webp',
+        alt: 'Painel da artista com a lista de obras e ações de cadastro e edição'
+      },
+      {
+        src: 'images/projects/carolina-cordeiro-art/editor.webp',
+        alt: 'Formulário de edição com prévia da imagem, técnica, categoria e opções de publicação'
+      }
+    ],
+    liveUrl: 'https://carolinacordeiro-art.up.railway.app/',
     isPrivate: true
   },
   {

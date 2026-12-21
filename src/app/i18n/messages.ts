@@ -37,18 +37,18 @@ const pt = {
     languages: 'Idiomas',
     proficiency: 'Português nativo e inglês fluente (C2).',
     projects: 'Projetos e estudos',
-    projectExperience: 'Aplicações web e APIs com C#/.NET, ASP.NET Core, Angular e TypeScript, além de prática com PostgreSQL e SQL Server.'
+    projectExperience: 'Desenvolvo aplicações em Angular e APIs em C# com ASP.NET Core. Nos projetos editoriais e artísticos, implementei controle de acesso, persistência com EF Core e testes automatizados com xUnit e Vitest.'
   },
   skills: {
     heading: 'Habilidades',
     description: 'Tecnologias usadas no trabalho, em projetos para clientes e em estudos.',
     backend: {
       title: 'Backend, APIs e dados',
-      description: 'Python, FastAPI e APIs REST no trabalho com ERP. C#/.NET, ASP.NET Core, PostgreSQL e SQL Server em projetos.'
+      description: 'Uso Python e FastAPI em sistemas de ERP. Nos projetos em C#, organizo as APIs por funcionalidade e uso EF Core com SQLite para persistência.'
     },
     web: {
       title: 'Web e mobile',
-      description: 'Desenvolvimento e manutenção com Flutter em ambiente profissional. Angular e TypeScript em projetos web.'
+      description: 'Desenvolvo interfaces em Flutter no trabalho e aplicações em Angular com renderização no servidor, painéis administrativos e testes com Vitest.'
     },
     games: {
       title: 'Jogos',
@@ -56,7 +56,7 @@ const pt = {
     },
     infrastructure: {
       title: 'Infraestrutura e Ferramentas',
-      description: 'Uso profissional de servidores Linux e de aplicações e serviços em contêineres com Docker. Versionamento com Git e GitHub.'
+      description: 'Trabalho com Linux e Docker. Em projetos web, configurei o Caddy como proxy reverso e volumes persistentes para dados e imagens.'
     },
     containers: 'Contêineres'
   },
@@ -71,7 +71,7 @@ const pt = {
     visitSite: 'Acessar site',
     viewDemo: 'Ver demo',
     repository: 'Repositório',
-    privateSource: 'Projeto para cliente — código-fonte privado'
+    privateSource: 'Código-fonte privado'
   },
   carousel: {
     images: 'Imagens do projeto',
@@ -80,6 +80,7 @@ const pt = {
     nextImage: 'Próxima imagem',
     image: 'Imagem',
     zoom: 'Visualização ampliada da imagem do projeto',
+    fullSize: 'Tamanho original',
     previous: 'Anterior',
     next: 'Próxima',
     closeZoom: 'Fechar visualização ampliada',
@@ -139,18 +140,18 @@ const en = {
     languages: 'Languages',
     proficiency: 'Native Portuguese and fluent English (C2).',
     projects: 'Projects and independent study',
-    projectExperience: 'I build web applications and APIs with C#/.NET, ASP.NET Core, Angular, and TypeScript, and have hands-on experience with PostgreSQL and SQL Server.'
+    projectExperience: 'I build Angular applications and C# APIs with ASP.NET Core. For the publishing platform and art portfolio, I implemented access controls, data persistence with EF Core, and automated tests with xUnit and Vitest.'
   },
   skills: {
     heading: 'Skills',
     description: 'Technologies I use at work, in client projects, and in independent study.',
     backend: {
       title: 'Backend, APIs, and data',
-      description: 'Python, FastAPI, and REST APIs for ERP development. C#/.NET, ASP.NET Core, PostgreSQL, and SQL Server in projects.'
+      description: 'I use Python and FastAPI for ERP systems. In C# projects, I organize APIs by feature and use EF Core with SQLite for persistence.'
     },
     web: {
       title: 'Web and mobile',
-      description: 'Professional experience building and maintaining Flutter applications. Angular and TypeScript in web projects.'
+      description: 'I build Flutter interfaces at work and Angular applications with server-side rendering, admin dashboards, and Vitest tests.'
     },
     games: {
       title: 'Game development',
@@ -158,7 +159,7 @@ const en = {
     },
     infrastructure: {
       title: 'Infrastructure and tools',
-      description: 'Professional experience with Linux servers and Docker containers for applications and services. Version control with Git and GitHub.'
+      description: 'I work with Linux and Docker. For web projects, I configured Caddy as a reverse proxy and persistent volumes for data and images.'
     },
     containers: 'Containers'
   },
@@ -173,7 +174,7 @@ const en = {
     visitSite: 'Visit website',
     viewDemo: 'View demo',
     repository: 'Repository',
-    privateSource: 'Client project — private source code'
+    privateSource: 'Private source code'
   },
   carousel: {
     images: 'Project images',
@@ -182,6 +183,7 @@ const en = {
     nextImage: 'Next image',
     image: 'Image',
     zoom: 'Enlarged project image',
+    fullSize: 'Full size',
     previous: 'Previous',
     next: 'Next',
     closeZoom: 'Close enlarged image',
