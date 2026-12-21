@@ -25,13 +25,16 @@
 
     <dialog #zoom class="portfolio-dialog zoom-dialog"
       [attr.aria-label]="copy().zoom"
-      (click)="$event.target === zoom && zoom.close()" (close)="isZoomOpen = false">
+      (click)="$event.target === zoom ? zoom.close() : null" (close)="isZoomOpen = false">
       @if (isZoomOpen) {
         <div class="zoom-content">
           <div class="zoom-header">
             <span class="carousel-counter" aria-live="polite" aria-atomic="true">
               <span class="visually-hidden">{{ copy().image }} </span>{{ currentIndex + 1 }} / {{ images.length }}
             </span>
+            <a class="btn btn-sm btn-outline-secondary" [href]="image.src" target="_blank" rel="noopener noreferrer">
+              {{ copy().fullSize }} <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+            </a>
           </div>
           <img class="zoom-image" [src]="image.src" [alt]="image.alt" />
 
